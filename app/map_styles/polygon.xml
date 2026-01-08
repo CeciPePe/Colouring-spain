@@ -1171,18 +1171,67 @@
         </Rule>
     </Style>
     <Style name="is_domestic">
-        <Rule>
-            <Filter>[is_domestic] = "yes"</Filter>
-            <PolygonSymbolizer fill="#f7ec25" />
-        </Rule>
-        <Rule>
-            <Filter>[is_domestic] = "mixed domestic/non-domestic"</Filter>
-            <PolygonSymbolizer fill="#fc9b2a" />
-        </Rule>
-        <Rule>
-            <Filter>[is_domestic] = "no"</Filter>
-            <PolygonSymbolizer fill="#ff2121" />
-        </Rule>
+        <Rule><Filter>[is_domestic] = "commercial_0"</Filter><PolygonSymbolizer fill="#FFB300" /></Rule>
+        <Rule><Filter>[is_domestic] = "commercial_1"</Filter><PolygonSymbolizer fill="#FF8C00" /></Rule>
+        <Rule><Filter>[is_domestic] = "commercial_2"</Filter><PolygonSymbolizer fill="#E65100" /></Rule>
+        <Rule><Filter>[is_domestic] = "commercial_3"</Filter><PolygonSymbolizer fill="#FF6F00" /></Rule>
+        <Rule><Filter>[is_domestic] = "commercial_4"</Filter><PolygonSymbolizer fill="#FFA726" /></Rule>
+        <Rule><Filter>[is_domestic] = "commercial_5"</Filter><PolygonSymbolizer fill="#F57C00" /></Rule>
+        <Rule><Filter>[is_domestic] = "commercial_6"</Filter><PolygonSymbolizer fill="#FB8C00" /></Rule>
+
+        <!-- Cultural -->
+        <Rule><Filter>[is_domestic] = "cultural_0"</Filter><PolygonSymbolizer fill="#8E24AA" /></Rule>
+        <Rule><Filter>[is_domestic] = "cultural_1"</Filter><PolygonSymbolizer fill="#AB47BC" /></Rule>
+        <Rule><Filter>[is_domestic] = "cultural_2"</Filter><PolygonSymbolizer fill="#CE93D8" /></Rule>
+
+        <!-- Entertainment Venues -->
+        <Rule><Filter>[is_domestic] = "entertainment_venues_0"</Filter><PolygonSymbolizer fill="#3949AB" /></Rule>
+        <Rule><Filter>[is_domestic] = "entertainment_venues_1"</Filter><PolygonSymbolizer fill="#5C6BC0" /></Rule>
+
+        <!-- Healthcare and Charity -->
+        <Rule><Filter>[is_domestic] = "healthcare_and_charity_0"</Filter><PolygonSymbolizer fill="#00897B" /></Rule>
+        <Rule><Filter>[is_domestic] = "healthcare_and_charity_1"</Filter><PolygonSymbolizer fill="#26A69A" /></Rule>
+        <Rule><Filter>[is_domestic] = "healthcare_and_charity_2"</Filter><PolygonSymbolizer fill="#80CBC4" /></Rule>
+
+        <!-- Industrial -->
+        <Rule><Filter>[is_domestic] = "industrial_0"</Filter><PolygonSymbolizer fill="#6D4C41" /></Rule>
+        <Rule><Filter>[is_domestic] = "industrial_1"</Filter><PolygonSymbolizer fill="#8D6E63" /></Rule>
+        <Rule><Filter>[is_domestic] = "industrial_2"</Filter><PolygonSymbolizer fill="#A1887F" /></Rule>
+
+        <!-- Leisure and Hospitality -->
+        <Rule><Filter>[is_domestic] = "leisure_and_hospitality_0"</Filter><PolygonSymbolizer fill="#FF7043" /></Rule>
+        <Rule><Filter>[is_domestic] = "leisure_and_hospitality_1"</Filter><PolygonSymbolizer fill="#FFAB91" /></Rule>
+        <Rule><Filter>[is_domestic] = "leisure_and_hospitality_2"</Filter><PolygonSymbolizer fill="#F4511E" /></Rule>
+
+        <!-- Offices -->
+        <Rule><Filter>[is_domestic] = "offices_0"</Filter><PolygonSymbolizer fill="#1E88E5" /></Rule>
+        <Rule><Filter>[is_domestic] = "offices_1"</Filter><PolygonSymbolizer fill="#42A5F5" /></Rule>
+        <Rule><Filter>[is_domestic] = "offices_2"</Filter><PolygonSymbolizer fill="#90CAF9" /></Rule>
+
+        <!-- Residential -->
+        <Rule><Filter>[is_domestic] = "residential_0"</Filter><PolygonSymbolizer fill="#43A047" /></Rule>
+        <Rule><Filter>[is_domestic] = "residential_1"</Filter><PolygonSymbolizer fill="#66BB6A" /></Rule>
+        <Rule><Filter>[is_domestic] = "residential_2"</Filter><PolygonSymbolizer fill="#81C784" /></Rule>
+        <Rule><Filter>[is_domestic] = "residential_3"</Filter><PolygonSymbolizer fill="#A5D6A7" /></Rule>
+        <Rule><Filter>[is_domestic] = "residential_4"</Filter><PolygonSymbolizer fill="#C8E6C9" /></Rule>
+
+        <!-- Singular Buildings -->
+        <Rule><Filter>[is_domestic] = "singular_building_0"</Filter><PolygonSymbolizer fill="#F06292" /></Rule>
+        <Rule><Filter>[is_domestic] = "singular_building_1"</Filter><PolygonSymbolizer fill="#EC407A" /></Rule>
+
+        <!-- Sports Facilities -->
+        <Rule><Filter>[is_domestic] = "sports_facilities_0"</Filter><PolygonSymbolizer fill="#26C6DA" /></Rule>
+        <Rule><Filter>[is_domestic] = "sports_facilities_1"</Filter><PolygonSymbolizer fill="#00ACC1" /></Rule>
+        <Rule><Filter>[is_domestic] = "sports_facilities_2"</Filter><PolygonSymbolizer fill="#4DD0E1" /></Rule>
+
+        <!-- Urbanization Land -->
+        <Rule><Filter>[is_domestic] = "urbanization_land_0"</Filter><PolygonSymbolizer fill="#9E9D24" /></Rule>
+        <Rule><Filter>[is_domestic] = "urbanization_land_1"</Filter><PolygonSymbolizer fill="#CDDC39" /></Rule>
+
+        <!-- Warehouse Parking -->
+        <Rule><Filter>[is_domestic] = "warehouse_parking_0"</Filter><PolygonSymbolizer fill="#757575" /></Rule>
+        <Rule><Filter>[is_domestic] = "warehouse_parking_1"</Filter><PolygonSymbolizer fill="#9E9E9E" /></Rule>
+        <Rule><Filter>[is_domestic] = "warehouse_parking_2"</Filter><PolygonSymbolizer fill="#BDBDBD" /></Rule>
         <Rule>
             <MaxScaleDenominator>17061</MaxScaleDenominator>
             <MinScaleDenominator>4264</MinScaleDenominator>
@@ -1673,7 +1722,7 @@
     </Style>
     <Style name="landuse">
         <Rule>
-            <Filter>[current_landuse_order] = "Agriculture And Fisheries"</Filter>
+            <Filter>[current_landuse_order] = "Healthcare_and_Charity"</Filter>
             <PolygonSymbolizer fill="#73ccd1" />
         </Rule>
         <Rule>
@@ -1681,19 +1730,19 @@
             <PolygonSymbolizer fill="#45cce3" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Unclassified, presumed non-residential"</Filter>
+            <Filter>[current_landuse_order] = "Sports_facilities"</Filter>
             <PolygonSymbolizer fill="#6c6f8e" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Recreation And Leisure"</Filter>
+            <Filter>[current_landuse_order] = "Warehouse_Parking"</Filter>
             <PolygonSymbolizer fill="#ffbfbf" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Transport"</Filter>
+            <Filter>[current_landuse_order] = "Industrial"</Filter>
             <PolygonSymbolizer fill="#b3de69" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Utilities And Infrastructure"</Filter>
+            <Filter>[current_landuse_order] = "Leisure_and_Hospitality"</Filter>
             <PolygonSymbolizer fill="#cccccc" />
         </Rule>
         <Rule>
@@ -1713,27 +1762,27 @@
             <PolygonSymbolizer fill="#1157fa" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Community Services"</Filter>
+            <Filter>[current_landuse_order] = "Offices"</Filter>
             <PolygonSymbolizer fill="#fa667d" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Retail"</Filter>
+            <Filter>[current_landuse_order] = "Commercial"</Filter>
             <PolygonSymbolizer fill="#ff8c00" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Industry And Business"</Filter>
+            <Filter>[current_landuse_order] = "Urbanization_land"</Filter>
             <PolygonSymbolizer fill="#f5f58f" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Vacant And Derelict"</Filter>
+            <Filter>[current_landuse_order] = "Singular_building"</Filter>
             <PolygonSymbolizer fill="#ffffff" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Defence"</Filter>
+            <Filter>[current_landuse_order] = "Cultural"</Filter>
             <PolygonSymbolizer fill="#898944" />
         </Rule>
         <Rule>
-            <Filter>[current_landuse_order] = "Mixed Use"</Filter>
+            <Filter>[current_landuse_order] = "Entertainment_venues"</Filter>
             <PolygonSymbolizer fill="#e5050d" />
         </Rule>
 
@@ -1750,7 +1799,7 @@
     </Style>
     <Style name="original_landuse">
         <Rule>
-            <Filter>[typology_original_use_order] = "Agriculture And Fisheries"</Filter>
+            <Filter>[typology_original_use_order] = "Healthcare_and_Charity"</Filter>
             <PolygonSymbolizer fill="#73ccd1" />
         </Rule>
         <Rule>
@@ -1758,19 +1807,19 @@
             <PolygonSymbolizer fill="#45cce3" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Unclassified, presumed non-residential"</Filter>
+            <Filter>[typology_original_use_order] = "Sports_facilities"</Filter>
             <PolygonSymbolizer fill="#6c6f8e" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Recreation And Leisure"</Filter>
+            <Filter>[typology_original_use_order] = "Warehouse_Parking"</Filter>
             <PolygonSymbolizer fill="#ffbfbf" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Transport"</Filter>
+            <Filter>[typology_original_use_order] = "Industrial"</Filter>
             <PolygonSymbolizer fill="#b3de69" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Utilities And Infrastructure"</Filter>
+            <Filter>[typology_original_use_order] = "Leisure_and_Hospitality"</Filter>
             <PolygonSymbolizer fill="#cccccc" />
         </Rule>
         <Rule>
@@ -1790,27 +1839,27 @@
             <PolygonSymbolizer fill="#1157fa" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Community Services"</Filter>
+            <Filter>[typology_original_use_order] = "Offices"</Filter>
             <PolygonSymbolizer fill="#fa667d" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Retail"</Filter>
+            <Filter>[typology_original_use_order] = "Commercial"</Filter>
             <PolygonSymbolizer fill="#ff8c00" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Industry And Business"</Filter>
+            <Filter>[typology_original_use_order] = "Urbanization_land"</Filter>
             <PolygonSymbolizer fill="#f5f58f" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Vacant And Derelict"</Filter>
+            <Filter>[typology_original_use_order] = "Singular_building"</Filter>
             <PolygonSymbolizer fill="#ffffff" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Defence"</Filter>
+            <Filter>[typology_original_use_order] = "Cultural"</Filter>
             <PolygonSymbolizer fill="#898944" />
         </Rule>
         <Rule>
-            <Filter>[typology_original_use_order] = "Mixed Use"</Filter>
+            <Filter>[typology_original_use_order] = "Entertainment_venues"</Filter>
             <PolygonSymbolizer fill="#e5050d" />
         </Rule>
 

@@ -628,21 +628,21 @@ export const categoryMapsConfig: {[key in Category]: CategoryMapDefinition[]} = 
             legend: {
                 title: 'Original Land Use',
                 elements: [
-                    { color: '#e5050d', text: 'Mixed Use' },
+                    { color: '#e5050d', text: 'Entertainment_venues' },
                     { subtitle: 'Single use:'},
                     { color: '#252aa6', text: 'Residential (unverified)' },
                     { color: '#7025a6', text: 'Residential (verified)' },
-                    { color: '#ff8c00', text: 'Retail' },
-                    { color: '#f5f58f', text: 'Industry & Business' },
-                    { color: '#fa667d', text: 'Community Services' },
-                    { color: '#ffbfbf', text: 'Recreation & Leisure' },
-                    { color: '#b3de69', text: 'Transport' },
-                    { color: '#cccccc', text: 'Utilities & Infrastructure' },
-                    { color: '#898944', text: 'Defence' },
-                    { color: '#73ccd1', text: 'Agriculture' },
+                    { color: '#ff8c00', text: 'Commercial' },
+                    { color: '#f5f58f', text: 'Urbanization_land' },
+                    { color: '#fa667d', text: 'Offices' },
+                    { color: '#ffbfbf', text: 'Warehouse_Parking' },
+                    { color: '#b3de69', text: 'Industrial' },
+                    { color: '#cccccc', text: 'Leisure_and_Hospitality' },
+                    { color: '#898944', text: 'Cultural' },
+                    { color: '#73ccd1', text: 'Healthcare_and_Charity' },
                     { color: '#45cce3', text: 'Minerals' },
-                    { color: '#ffffff', text: 'Vacant & Derelict' },
-                    { color: '#6c6f8e', text: 'Unclassified, presumed non-residential' }
+                    { color: '#ffffff', text: 'Singular building' },
+                    { color: '#6c6f8e', text: 'Sports_facilities' }
                 ]
             },
         },
@@ -725,33 +725,93 @@ export const categoryMapsConfig: {[key in Category]: CategoryMapDefinition[]} = 
             legend: {
                 title: 'Land Use',
                 elements: [
-                    { color: '#e5050d', text: 'Mixed Use' },
+                    { color: '#e5050d', text: 'Entertainment_venues' },
                     { subtitle: 'Single use:'},
                     { color: '#252aa6', text: 'Residential (unverified)' },
                     { color: '#7025a6', text: 'Residential (verified)' },
-                    { color: '#ff8c00', text: 'Retail' },
-                    { color: '#f5f58f', text: 'Industry & Business' },
-                    { color: '#fa667d', text: 'Community Services' },
-                    { color: '#ffbfbf', text: 'Recreation & Leisure' },
-                    { color: '#b3de69', text: 'Transport' },
-                    { color: '#cccccc', text: 'Utilities & Infrastructure' },
-                    { color: '#898944', text: 'Defence' },
-                    { color: '#73ccd1', text: 'Agriculture' },
+                    { color: '#ff8c00', text: 'Commercial' },
+                    { color: '#f5f58f', text: 'Urbanization_land' },
+                    { color: '#fa667d', text: 'Offices' },
+                    { color: '#ffbfbf', text: 'Warehouse_Parking' },
+                    { color: '#b3de69', text: 'Industrial' },
+                    { color: '#cccccc', text: 'Leisure_and_Hospitality' },
+                    { color: '#898944', text: 'Cultural' },
+                    { color: '#73ccd1', text: 'Healthcare_and_Charity' },
                     { color: '#45cce3', text: 'Minerals' },
-                    { color: '#ffffff', text: 'Vacant & Derelict' },
-                    { color: '#6c6f8e', text: 'Unclassified, presumed non-residential' }
+                    { color: '#ffffff', text: 'Singular building' },
+                    { color: '#6c6f8e', text: 'Sports_facilities' }
                 ]
             },
         },
         {
             mapStyle: 'is_domestic',
             legend: {
-                title: 'Residential building',
+                title: 'Clusters',
                 elements: [
-                    { color: '#f7ec25', text: 'Residential' },
-                    { color: '#fc9b2a', text: 'Mixed' },
-                    { color: '#ff2121', text: 'Non-residential' },
-                ]
+		    // --- Commercial ---
+		    { color: '#E65100', text: 'commercial_2' },
+		    { color: '#F57C00', text: 'commercial_5' },
+		    { color: '#FB8C00', text: 'commercial_6' },
+		    { color: '#FF6F00', text: 'commercial_3' },
+		    { color: '#FFB300', text: 'commercial_0' },
+		    { color: '#FFA726', text: 'commercial_4' },
+		    { color: '#FF8C00', text: 'commercial_1' },
+
+		    // --- Cultural ---
+		    { color: '#AB47BC', text: 'cultural_1' },
+		    { color: '#8E24AA', text: 'cultural_0' },
+		    { color: '#CE93D8', text: 'cultural_2' },
+
+		    // --- Entertainment Venues ---
+		    { color: '#3949AB', text: 'entertainment_venues_0' },
+		    { color: '#5C6BC0', text: 'entertainment_venues_1' },
+
+		    // --- Healthcare and Charity ---
+		    { color: '#00897B', text: 'healthcare_and_charity_0' },
+		    { color: '#80CBC4', text: 'healthcare_and_charity_2' },
+		    { color: '#26A69A', text: 'healthcare_and_charity_1' },
+
+		    // --- Industrial ---
+		    { color: '#8D6E63', text: 'industrial_1' },
+		    { color: '#6D4C41', text: 'industrial_0' },
+		    { color: '#A1887F', text: 'industrial_2' },
+
+		    // --- Leisure and Hospitality ---
+		    { color: '#FF7043', text: 'leisure_and_hospitality_0' },
+		    { color: '#F4511E', text: 'leisure_and_hospitality_2' },
+		    { color: '#FFAB91', text: 'leisure_and_hospitality_1' },
+
+		    // --- Offices ---
+		    { color: '#90CAF9', text: 'offices_2' },
+		    { color: '#1E88E5', text: 'offices_0' },
+		    { color: '#42A5F5', text: 'offices_1' },
+
+		    // --- Residential ---
+		    { color: '#43A047', text: 'residential_0' },
+		    { color: '#C8E6C9', text: 'residential_4' },
+		    { color: '#81C784', text: 'residential_2' },
+		    { color: '#A5D6A7', text: 'residential_3' },
+		    { color: '#66BB6A', text: 'residential_1' },
+
+		    // --- Singular Buildings ---
+		    { color: '#F06292', text: 'singular_building_0' },
+		    { color: '#EC407A', text: 'singular_building_1' },
+
+		    // --- Sports Facilities ---
+		    { color: '#00ACC1', text: 'sports_facilities_1' },
+		    { color: '#26C6DA', text: 'sports_facilities_0' },
+		    { color: '#4DD0E1', text: 'sports_facilities_2' },
+
+		    // --- Urbanization Land ---
+		    { color: '#CDDC39', text: 'urbanization_land_1' },
+		    { color: '#9E9D24', text: 'urbanization_land_0' },
+
+		    // --- Warehouse Parking ---
+		    { color: '#BDBDBD', text: 'warehouse_parking_2' },
+		    { color: '#757575', text: 'warehouse_parking_0' },
+		    { color: '#9E9E9E', text: 'warehouse_parking_1' },
+		]
+
             }
         }
     ],

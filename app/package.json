@@ -6,7 +6,7 @@
   "license": "MIT",
   "scripts": {
     "clean": "rm -rf build",
-    "start": "razzle start",
+    "start": "PGHOST=localhost PGDATABASE=colouringcitiesdb PGUSER=colouring_cities PGPASSWORD=12345 PGPORT=5432 TILECACHE_PATH=tilecache APP_COOKIE_SECRET=123456 razzle start",
     "build": "razzle build",
     "test": "razzle test --env=jsdom",
     "lint": "eslint --ext .tsx --ext .ts .",
